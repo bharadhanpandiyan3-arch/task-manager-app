@@ -1,0 +1,44 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background: linear-gradient( rgba(10, 168, 134, 0.26));
+}
+
+.choices button {
+  font-size: 18px;
+  padding: 10px 20px;
+  margin: 10px;
+  cursor: pointer;
+  border-radius: 8px;
+  border: none;
+  background: #4CAF50;
+  color: white;
+  transition: 0.3s;
+}
+.choices button:hover {
+  background: #45a049;
+}
+.result {
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+
+@media (max-width: 600px) {
+  body {
+    
+    font-size: 16px;
+
+  }
+
+  .choices button {
+    font-size: 16px;
+    padding: 12px;
+    width: 100%; /* Buttons take full width on small screens */
+    margin: 5px 0;
+  }
+
+  .result , #score, #finalResult{
+    font-size: 18px;
+  }
+}
